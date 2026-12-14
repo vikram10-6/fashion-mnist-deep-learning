@@ -1,0 +1,19 @@
+# data (downloaded automatically, see DATASET.md)
+data/*
+!data/.gitkeep
+# smoke-test output (synthetic data, never commit as results)
+outputs_smoke/
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+# model weights (not needed to reproduce)
+*.keras
+*.h5
